@@ -70,4 +70,3 @@ next-env.d.ts
 
 # Temporary creation directory
 /ollama-bot/
-config.bat
